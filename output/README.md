@@ -18,5 +18,3 @@ setting or the source code changes, start a new run:
 python main.py --checkpoint 1
 python main.py --checkpoint 2 --run-dir output/runs/<run-id>
 ```
-
-Aggregate-only outputs that are safe to publish are copied to `examples/`.
