@@ -1,0 +1,54 @@
+# ---------------------------------------------------------------------------
+# Environments, caches, build artifacts
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# ---------------------------------------------------------------------------
+# Editors and operating systems
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Participant data and run artifacts: never committed.
+# ABIDE I and ADHD-200 are redistributable only under their own data terms,
+# and run outputs contain per-participant rows (subject ID, diagnosis, age,
+# sex, site). Obtain the data from its sources; do not publish it here.
+# The negations keep the empty folders in the tree so a clone has them.
+# ---------------------------------------------------------------------------
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+external/
+
+# ---------------------------------------------------------------------------
+# Safety net: imaging, array and phenotype files anywhere in the tree, in case
+# one is ever copied outside input/ or output/.
+# ---------------------------------------------------------------------------
+*.npy
+*.npz
+*.nii
+*.nii.gz
+*.1D
+*_roi_CC200.txt
+*_phenotypic.csv
+Phenotypic_*.csv
+CPAC_subject_list_*.yml
+participants.csv
+participants_processed.csv
+participant_identity_audit.csv
+participant_roi_qc.csv
+final_eligible_cohort.csv
+excluded_participants.csv
+provenance_recovery_manifest.csv
+model_predictions.csv
